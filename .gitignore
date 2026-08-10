@@ -1,8 +1,4 @@
-# WordPress core (if managed separately)
-/wp-admin/
-/wp-includes/
-
-# Configuration files
+# Configuration files (sensitive)
 wp-config.php
 .htaccess
 
