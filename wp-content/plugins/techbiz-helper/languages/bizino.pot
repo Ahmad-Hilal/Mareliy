@@ -1,0 +1,3259 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bizino Core\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-02-23 07:18+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.3; wp-6.1.1\n"
+"X-Domain: bizino"
+
+#. 1: Plugin name 2: Elementor
+#: addons/addons.php:156
+#, php-format
+msgid "\"%1$s\" requires \"%2$s\" to be installed and activated."
+msgstr ""
+
+#. 1: Plugin name 2: Elementor 3: Required Elementor version
+#. 1: Plugin name 2: PHP 3: Required PHP version
+#: addons/addons.php:180 addons/addons.php:204
+#, php-format
+msgid "\"%1$s\" requires \"%2$s\" version %3$s or greater."
+msgstr ""
+
+#: addons/header/bizino-mobile-menu.php:58 addons/widgets/bizino-cta-box.php:98
+#: addons/widgets/bizino-logo-carousel.php:64
+#: addons/widgets/bizino-pricing-plan.php:88
+#: addons/widgets/bizino-salon-infobox.php:92
+#: addons/widgets/bizino-service-box.php:67
+msgid "#"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:257 addons/widgets/bizino-package.php:370
+msgid "$"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:72
+msgid "$13"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:142
+msgid "$56"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:120 addons/widgets/bizino-counter.php:125
+msgid "+"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:56
+msgid "+ 1 333 555 999"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:129
+msgid "+89 (0) 1256 2156"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:273
+msgid "/ Month"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:150
+msgid "/Month"
+msgstr ""
+
+#: addons/widgets/bizino-work-approach.php:66
+#: addons/widgets/bizino-work-approach.php:97
+msgid "01"
+msgstr ""
+
+#: addons/widgets/bizino-work-approach.php:101
+msgid "02"
+msgstr ""
+
+#: addons/widgets/bizino-work-approach.php:105
+msgid "03"
+msgstr ""
+
+#: addons/widgets/bizino-work-approach.php:109
+msgid "04"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:85
+msgid "16"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:53
+msgid "2020"
+msgstr ""
+
+#: addons/widgets/features-box.php:347
+msgid "21"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:119
+msgid "23"
+msgstr ""
+
+#: addons/header/header.php:79
+msgid "250 Main Street, 2nd Floor. USA"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:80 addons/widgets/bizino-counter.php:109
+msgid "259"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:124
+msgid "32"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:73 addons/widgets/bizino-contact.php:87
+#: addons/widgets/bizino-contact.php:91 addons/widgets/bizino-contact.php:95
+msgid "3556 Hartford Way Vlg, Mount Pleasant, SC, 29466, Australia."
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:67
+msgid "4"
+msgstr ""
+
+#: addons/widgets/features-box.php:110
+msgid "45"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:76
+msgid "5"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:265
+msgid "54"
+msgstr ""
+
+#: addons/widgets/features-box.php:87 addons/widgets/features-box.php:106
+msgid "60"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:68
+msgid "766 Walker Road, Suite D, Great Virginia 22066"
+msgstr ""
+
+#: addons/widgets/features-box.php:114
+msgid "85"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:114
+msgid "958"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:116
+#: addons/widgets/bizino-about-us.php:118
+msgid "About Description"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:70
+msgid "About Image"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:82
+msgid "About Image Two"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:160
+msgid "About List"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:94
+msgid "About Subtitle"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:105
+msgid "About Title"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:47
+msgid "About Us"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:97
+msgid "About Us Subtitle"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:108
+msgid "About Us Title"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:117
+msgid "Active"
+msgstr ""
+
+#: inc/widgets/contact-info-widget.php:25
+msgid "Add Contact Info"
+msgstr ""
+
+#: inc/builder/builder.php:193 inc/builder/builder.php:225
+msgid "Add New"
+msgstr ""
+
+#: inc/builder/builder.php:194
+msgid "Add New Footer"
+msgstr ""
+
+#: inc/builder/builder.php:226
+msgid "Add New Header"
+msgstr ""
+
+#: inc/widgets/recent-post-widget.php:22
+msgid "Add Recent Posts Widget"
+msgstr ""
+
+#: addons/header/header.php:153 addons/widgets/social-media.php:89
+msgid "Add Social Icon"
+msgstr ""
+
+#: inc/widgets/contact-info-widget.php:137
+msgid "Address :"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:219
+msgid "Address Color"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:239
+msgid "Address Margin"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:251
+msgid "Address Padding"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:211
+msgid "Address Styling"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:231
+msgid "Address Typography"
+msgstr ""
+
+#: addons/widgets/features-box.php:226
+msgid "Agency Growth Check"
+msgstr ""
+
+#: addons/widgets/bizino-button.php:98 addons/widgets/section-title.php:135
+msgid "Alignment"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:129
+msgid "Alines Jakson"
+msgstr ""
+
+#: inc/builder/builder.php:198
+msgid "All Footer"
+msgstr ""
+
+#: inc/builder/builder.php:230
+msgid "All Header"
+msgstr ""
+
+#: addons/widgets/features-box.php:245
+msgid "All Services"
+msgstr ""
+
+#: addons/widgets/features-box.php:255
+msgid "All Services Link"
+msgstr ""
+
+#: addons/widgets/bizino-work-approach.php:106
+msgid "Analysis Your Project"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:104
+msgid ""
+"Analyzing competing products or services can give you an idea of what "
+"already exists in your industry. This can help you find ways to improve your "
+"idea."
+msgstr ""
+
+#: addons/widgets/bizino-package.php:699 addons/widgets/features-box.php:623
+msgid "Animation Control"
+msgstr ""
+
+#: inc/bizinoajax.php:61
+msgid "Apikey Or Listid Missing."
+msgstr ""
+
+#: addons/widgets/bizino-instagram-gallery.php:139
+#: addons/widgets/bizino-testimonial.php:386
+msgid "Arrow Color"
+msgstr ""
+
+#: addons/widgets/bizino-instagram-gallery.php:150
+#: addons/widgets/bizino-testimonial.php:397
+msgid "Arrow Hover Color"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:170 addons/widgets/features-box.php:203
+msgid "Arrow Icon Link"
+msgstr ""
+
+#: addons/widgets/bizino-instagram-gallery.php:131
+#: addons/widgets/bizino-testimonial.php:378
+msgid "Arrow Styling"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:121
+#: addons/widgets/bizino-testimonial.php:151
+msgid "Arrows"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:95
+msgid "ASC"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:109
+msgid "Author"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:137 addons/widgets/features-box.php:380
+msgid "Author Designation"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:126 addons/widgets/features-box.php:371
+msgid "Author Name"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:216
+msgid "Authore Color"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:236
+msgid "Authore Margin"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:248
+msgid "Authore Padding"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:208
+msgid "Authore Styling"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:228
+msgid "Authore Typography"
+msgstr ""
+
+#: addons/widgets/bizino-logo-carousel.php:70
+msgid "Awards Title"
+msgstr ""
+
+#: addons/header/header.php:225 addons/widgets/features-box.php:93
+msgid "Background Color"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:65
+msgid "Background Image"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:65
+#: addons/widgets/bizino-work-approach.php:52
+msgid "Background image"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:56
+msgid "Basic Plan"
+msgstr ""
+
+#: addons/widgets/section-title.php:97
+msgid "Best Company of the year Awarded"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:209
+msgid "Bing SEO"
+msgstr ""
+
+#: addons/addons.php:287
+msgid "Bizino"
+msgstr ""
+
+#. Widget name will appear in UI
+#: inc/widgets/contact-info-widget.php:22
+msgid "Bizino :: Contact Info"
+msgstr ""
+
+#: inc/widgets/recent-post-widget.php:21
+msgid "Bizino :: Recent Posts"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:27
+msgid "Bizino About Us"
+msgstr ""
+
+#: inc/builder/builder.php:165 inc/builder/builder.php:166
+msgid "Bizino Builder"
+msgstr ""
+
+#: addons/widgets/bizino-button.php:24
+msgid "Bizino Button"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:26
+msgid "Bizino Call To Action"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:25
+msgid "Bizino Contact"
+msgstr ""
+
+#. Name of the plugin
+#: addons/addons.php:157 addons/addons.php:181 addons/addons.php:205
+msgid "Bizino Core"
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:23
+msgid "Bizino Faq"
+msgstr ""
+
+#: addons/widgets/features-box.php:23
+msgid "Bizino Features"
+msgstr ""
+
+#: inc/builder/builder.php:191
+msgid "Bizino Footer Builder"
+msgstr ""
+
+#: addons/addons.php:295
+msgid "Bizino Footer Elements"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:25
+msgid "Bizino Gallery"
+msgstr ""
+
+#: addons/header/header.php:27
+msgid "Bizino Header"
+msgstr ""
+
+#: inc/builder/builder.php:223
+msgid "Bizino Header Builder"
+msgstr ""
+
+#: addons/addons.php:303
+msgid "Bizino Header Elements"
+msgstr ""
+
+#: addons/widgets/image-with-video.php:23
+msgid "Bizino Image with Video"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:21
+msgid "Bizino Menu Area"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:22
+msgid "Bizino New Gallery"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:22
+msgid "Bizino New Team"
+msgstr ""
+
+#: inc/widgets/newslatter.php:25
+msgid "Bizino Newslatter"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:26
+msgid "Bizino Package"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:25
+msgid "Bizino Right Choice"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:22
+msgid "Bizino Salon Info Box"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:25
+msgid "Bizino Services"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:24
+msgid "Bizino Single Team"
+msgstr ""
+
+#: addons/widgets/social-media.php:23
+msgid "Bizino Social Media"
+msgstr ""
+
+#: addons/widgets/bizino-team.php:25
+msgid "Bizino Team"
+msgstr ""
+
+#: inc/widgets/newslatter.php:24
+msgid "Bizino:: Newsletter "
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:23 addons/widgets/bizino-blog.php:42
+msgid "Blog Post"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:50
+msgid "Blog Style"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:166
+msgid "Book Plan"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:169
+#: addons/widgets/bizino-about-us.php:424 addons/widgets/bizino-package.php:644
+#: addons/widgets/section-title.php:245
+msgid "Border"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:261
+msgid "Box Color"
+msgstr ""
+
+#: addons/widgets/bizino-testimonial.php:193
+msgid "Box Shadow"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:194
+msgid "Branding"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:126 addons/widgets/bizino-gallery.php:188
+#: addons/widgets/bizino-gallery.php:305
+#: addons/widgets/bizino-new-gallery.php:70
+msgid "Branding Marketing"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:71
+msgid "Business Consultin"
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:70 addons/widgets/bizino-faq.php:91
+msgid "Business leaders Ideas"
+msgstr ""
+
+#: addons/widgets/features-box.php:232
+msgid "Business Research"
+msgstr ""
+
+#: addons/widgets/features-box.php:229
+msgid "Business Startup"
+msgstr ""
+
+#: addons/widgets/bizino-button.php:43 addons/widgets/bizino-cta.php:85
+#: addons/widgets/bizino-newsletter.php:83
+#: addons/widgets/bizino-salon-infobox.php:266
+msgid "Button"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:284
+msgid "Button Bg Color"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:294
+msgid "Button Bg Hover Color"
+msgstr ""
+
+#: addons/header/header.php:448 addons/widgets/bizino-about-us.php:452
+#: addons/widgets/bizino-button.php:146 addons/widgets/bizino-package.php:566
+#: addons/widgets/bizino-right-choice.php:353
+#: addons/widgets/bizino-salon-infobox.php:274
+msgid "Button Color"
+msgstr ""
+
+#: addons/header/header.php:460 addons/widgets/bizino-about-us.php:463
+#: addons/widgets/bizino-button.php:157 addons/widgets/bizino-package.php:576
+#: addons/widgets/bizino-right-choice.php:364
+msgid "Button Hover Color"
+msgstr ""
+
+#: addons/widgets/bizino-button.php:75
+msgid "Button Icon Class"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:93
+msgid "Button Link"
+msgstr ""
+
+#: addons/widgets/bizino-button.php:198 addons/widgets/bizino-package.php:596
+msgid "Button Margin"
+msgstr ""
+
+#: addons/widgets/bizino-button.php:210 addons/widgets/bizino-package.php:608
+msgid "Button Padding"
+msgstr ""
+
+#: addons/header/header.php:440 addons/widgets/bizino-about-us.php:444
+#: addons/widgets/bizino-button.php:138
+#: addons/widgets/bizino-right-choice.php:345
+msgid "Button Shadow"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:287
+msgid "Button Show/Hide"
+msgstr ""
+
+#: addons/widgets/bizino-button.php:51
+msgid "Button Style"
+msgstr ""
+
+#: addons/header/header.php:431 addons/widgets/bizino-about-us.php:435
+#: addons/widgets/bizino-button.php:129 addons/widgets/bizino-package.php:557
+#: addons/widgets/bizino-right-choice.php:336
+msgid "Button Styling"
+msgstr ""
+
+#: addons/header/header.php:190 addons/widgets/bizino-button.php:66
+#: addons/widgets/bizino-button.php:68 addons/widgets/bizino-button.php:77
+#: addons/widgets/bizino-cta-box.php:87 addons/widgets/bizino-package.php:164
+#: addons/widgets/bizino-package.php:295
+#: addons/widgets/bizino-right-choice.php:74
+#: addons/widgets/bizino-right-choice.php:76
+#: addons/widgets/bizino-salon-infobox.php:82
+#: addons/widgets/bizino-working-process.php:120
+msgid "Button Text"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:260
+msgid "Button Text Color"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:271
+msgid "Button Text Hover Color"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:291
+msgid "Button Text Margin"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:303
+msgid "Button Text Padding"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:252
+msgid "Button Text Styling"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:283
+msgid "Button Text Typography"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:96
+msgid "Button Text Url?"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:588
+#: addons/widgets/bizino-salon-infobox.php:305
+msgid "Button Typography"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:172 addons/widgets/bizino-package.php:303
+#: addons/widgets/bizino-working-process.php:128
+msgid "Button URL"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:90
+msgid "Button Url"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:119
+msgid "call me:"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:48
+msgid "Call to action"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:90
+msgid "Call Us For Help:"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:457
+msgid "Category Color"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:469
+msgid "Category Typography"
+msgstr ""
+
+#: addons/widgets/bizino-button.php:106 addons/widgets/section-title.php:143
+msgid "Center"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:77
+msgid "CEO"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:77
+msgid "CEO & Founder"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:61
+#: addons/widgets/bizino-new-testimonial.php:76
+#: addons/widgets/bizino-testimonial.php:84
+msgid "Chef Leader"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:104
+#: addons/widgets/bizino-new-gallery.php:108
+msgid "Chief Operating"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:145 addons/widgets/image-with-video.php:64
+msgid "Choose Image"
+msgstr ""
+
+#: addons/widgets/image-with-video.php:77
+msgid "Choose Image 2"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:74
+#: addons/widgets/bizino-testimonial.php:82
+msgid "Client Designation"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:271
+#: addons/widgets/bizino-testimonial.php:330
+msgid "Client Designation Color"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:291
+#: addons/widgets/bizino-testimonial.php:350
+msgid "Client Designation Margin"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:303
+#: addons/widgets/bizino-testimonial.php:362
+msgid "Client Designation Padding"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:283
+#: addons/widgets/bizino-testimonial.php:342
+msgid "Client Designation Typography"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:58
+#: addons/widgets/bizino-new-testimonial.php:209
+#: addons/widgets/bizino-testimonial.php:90
+#: addons/widgets/bizino-testimonial.php:268
+msgid "Client Feedback"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:217
+#: addons/widgets/bizino-testimonial.php:276
+msgid "Client Feedback Color"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:237
+#: addons/widgets/bizino-testimonial.php:296
+msgid "Client Feedback Margin"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:249
+#: addons/widgets/bizino-testimonial.php:308
+msgid "Client Feedback Padding"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:229
+#: addons/widgets/bizino-testimonial.php:288
+msgid "Client Feedback Typography"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:49
+#: addons/widgets/bizino-testimonial.php:55
+msgid "Client Image"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:66
+#: addons/widgets/bizino-new-testimonial.php:155
+#: addons/widgets/bizino-testimonial.php:74
+#: addons/widgets/bizino-testimonial.php:214
+msgid "Client Name"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:163
+#: addons/widgets/bizino-testimonial.php:222
+msgid "Client Name Color"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:183
+#: addons/widgets/bizino-testimonial.php:242
+msgid "Client Name Margin"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:195
+#: addons/widgets/bizino-testimonial.php:254
+msgid "Client Name Padding"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:175
+#: addons/widgets/bizino-testimonial.php:234
+msgid "Client Name Typography"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:70
+msgid "Company Core Features?"
+msgstr ""
+
+#: addons/widgets/features-box.php:174 addons/widgets/features-box.php:223
+msgid "Complete Innovation"
+msgstr ""
+
+#: addons/widgets/features-box.php:383
+msgid "Consultant"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:132
+msgid "Consulting Power"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:44
+msgid "Contact"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:343
+msgid "Contact Color"
+msgstr ""
+
+#: addons/header/header.php:86
+msgid "Contact Email"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:71
+msgid "Contact Info"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:88
+#: addons/widgets/bizino-team.php:84
+msgid "Contact Number"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:312 addons/widgets/bizino-team.php:416
+msgid "Contact Number Color"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:353
+#: addons/widgets/bizino-single-team.php:322 addons/widgets/bizino-team.php:426
+msgid "Contact Number Hover Color"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:373
+#: addons/widgets/bizino-single-team.php:343 addons/widgets/bizino-team.php:447
+msgid "Contact Number Margin"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:385
+#: addons/widgets/bizino-single-team.php:355 addons/widgets/bizino-team.php:459
+msgid "Contact Number Padding"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:304 addons/widgets/bizino-team.php:408
+msgid "Contact Number Styling"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:365
+#: addons/widgets/bizino-single-team.php:335 addons/widgets/bizino-team.php:439
+msgid "Contact Number Typography"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:335
+msgid "Contact Styling"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:63
+msgid "Contact Title"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:59 addons/widgets/bizino-package.php:102
+#: addons/widgets/bizino-right-choice.php:58
+#: addons/widgets/bizino-service.php:102
+msgid "Content"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:161
+#: addons/widgets/bizino-newsletter.php:204
+#: addons/widgets/bizino-right-choice.php:230
+msgid "Content Color"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:181
+#: addons/widgets/bizino-newsletter.php:225
+#: addons/widgets/bizino-right-choice.php:252
+#: addons/widgets/features-box.php:606
+msgid "Content Margin"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:193
+#: addons/widgets/bizino-newsletter.php:237
+#: addons/widgets/bizino-right-choice.php:264
+#: addons/widgets/features-box.php:577
+msgid "Content Padding"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:153
+#: addons/widgets/bizino-newsletter.php:195
+#: addons/widgets/bizino-right-choice.php:222
+#: addons/widgets/features-box.php:533
+msgid "Content Styling"
+msgstr ""
+
+#: addons/header/header.php:252 addons/widgets/bizino-history.php:173
+#: addons/widgets/bizino-newsletter.php:217
+#: addons/widgets/bizino-right-choice.php:242
+msgid "Content Typography"
+msgstr ""
+
+#: addons/widgets/features-box.php:570
+msgid "content Typography"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:25 addons/widgets/bizino-counter.php:44
+msgid "Counter"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:78
+msgid "Counter Number"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:169 addons/widgets/bizino-counter.php:200
+#: addons/widgets/bizino-work-approach.php:184
+msgid "Counter Number Color"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:189 addons/widgets/bizino-counter.php:220
+#: addons/widgets/bizino-work-approach.php:204
+msgid "Counter Number Margin"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:201 addons/widgets/bizino-counter.php:232
+#: addons/widgets/bizino-work-approach.php:216
+msgid "Counter Number Padding"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:161 addons/widgets/bizino-counter.php:192
+#: addons/widgets/bizino-work-approach.php:176
+msgid "Counter Number Styling"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:86
+msgid "Counter Number Subscript"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:181 addons/widgets/bizino-counter.php:212
+#: addons/widgets/bizino-work-approach.php:196
+msgid "Counter Number Typography"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:94
+#: addons/widgets/bizino-work-approach.php:82
+msgid "Counter Title"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:178
+msgid "Create content that gets your business"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:195
+msgid "Creative"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:193
+msgid "Creative Marketing"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:22 addons/widgets/bizino-cta-box.php:38
+msgid "CTA Box"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:46
+msgid "CTA Box Style"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:78
+msgid "CTA Box Subtitle"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:69
+msgid "CTA Box Title"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:59
+msgid "CTA image"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:72
+#: addons/widgets/bizino-new-team-member.php:90
+#: addons/widgets/bizino-team.php:78 addons/widgets/bizino-team.php:86
+#: addons/widgets/bizino-testimonial.php:129
+msgid "Customer"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:111
+msgid "Date"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:59
+msgid "Davins Hair Salon"
+msgstr ""
+
+#: addons/widgets/features-box.php:345
+msgid "Day"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:127
+msgid "DBBL Bank Limited"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:116
+msgid "Deactivate"
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:94
+msgid "Defined as Systems Integrating"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:96
+msgid "DESC"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:313 addons/widgets/features-box.php:588
+msgid "Desc Color"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:335
+msgid "Desc Padding"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:325
+msgid "Desc Typography"
+msgstr ""
+
+#: addons/widgets/features-box.php:599
+msgid "desc Typography"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:75
+#: addons/widgets/bizino-new-team-member.php:70
+#: addons/widgets/bizino-new-testimonial.php:263
+#: addons/widgets/bizino-single-team.php:75 addons/widgets/bizino-team.php:76
+#: addons/widgets/bizino-testimonial.php:322
+msgid "Designation"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:271
+#: addons/widgets/bizino-new-team-member.php:278
+#: addons/widgets/bizino-single-team.php:247 addons/widgets/bizino-team.php:351
+msgid "Designation Color"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:288
+#: addons/widgets/bizino-single-team.php:257 addons/widgets/bizino-team.php:361
+msgid "Designation Hover Color"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:291
+#: addons/widgets/bizino-new-team-member.php:308
+#: addons/widgets/bizino-single-team.php:277 addons/widgets/bizino-team.php:381
+msgid "Designation Margin"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:303
+#: addons/widgets/bizino-new-team-member.php:320
+#: addons/widgets/bizino-single-team.php:289 addons/widgets/bizino-team.php:393
+msgid "Designation Padding"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:263
+#: addons/widgets/bizino-new-team-member.php:270
+#: addons/widgets/bizino-single-team.php:239 addons/widgets/bizino-team.php:343
+msgid "Designation Styling"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:283
+#: addons/widgets/bizino-new-team-member.php:300
+#: addons/widgets/bizino-single-team.php:269 addons/widgets/bizino-team.php:373
+msgid "Designation Typography"
+msgstr ""
+
+#: addons/widgets/features-box.php:78 addons/widgets/features-box.php:105
+msgid "Designing"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:199
+msgid "Digital Business Development"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:139
+msgid "Director, Company CEO"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:346
+msgid "Dot On"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:181
+msgid "Drive organic traffic and lead generation."
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:79
+msgid ""
+"Duis sed odio sit amet nibh vulputate cursus mauris Morbi ac cumsan ipsuy "
+"veli Nam nec tincidunt auctor uis sed odio sit amet ipsome nec tellus il "
+"tincidu ilm auctor Clas"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:205
+msgid "Easy Coding"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:98
+msgid "Easy To Connect With Customer"
+msgstr ""
+
+#: inc/builder/builder.php:196
+msgid "Edit Footer"
+msgstr ""
+
+#: inc/builder/builder.php:228
+msgid "Edit Header"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:64
+msgid "Effective Case Studies"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:79
+msgid "Elaborate your Company Style Grow Up Your Business"
+msgstr ""
+
+#: addons/addons.php:158 addons/addons.php:182
+msgid "Elementor"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:97
+#: addons/widgets/bizino-new-team-member.php:99
+msgid "Email"
+msgstr ""
+
+#: inc/widgets/contact-info-widget.php:126
+msgid "Email :"
+msgstr ""
+
+#: inc/builder/builder.php:82
+msgid "Enable Footer?"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:167 addons/widgets/bizino-package.php:298
+#: addons/widgets/bizino-working-process.php:123
+msgid "enter button text"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:177 addons/widgets/bizino-package.php:308
+#: addons/widgets/bizino-working-process.php:133
+msgid "enter button url"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:143 addons/widgets/bizino-package.php:266
+msgid "enter package price"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:258 addons/widgets/bizino-package.php:371
+msgid "enter package price currency"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:151 addons/widgets/bizino-package.php:274
+msgid "enter package price duration"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:159 addons/widgets/bizino-package.php:282
+msgid "enter package price Offer"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:127 addons/widgets/bizino-package.php:242
+#: addons/widgets/bizino-package.php:355
+msgid "enter price save"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:135 addons/widgets/bizino-package.php:250
+msgid "enter price title"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:91
+msgid "enter tab details info"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:99
+#: addons/widgets/bizino-working-process.php:107
+#: addons/widgets/bizino-working-process.php:115
+msgid "enter tab details List"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:75
+#: addons/widgets/bizino-working-process.php:83
+msgid "enter tab details title"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:197
+#: addons/widgets/bizino-working-process.php:56
+msgid "enter tab title"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:95
+msgid "Enter Your Email"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:103
+msgid "Estate Planning"
+msgstr ""
+
+#: addons/widgets/features-box.php:275
+msgid "Events"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:314
+msgid "Excerpt"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:322
+msgid "Excerpt Color"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:83
+msgid "Excerpt Length"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:334
+msgid "Excerpt Typography"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:121
+msgid "Exclude Categories"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:141
+msgid "Exclude Post"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:131
+msgid "Exclude Tags"
+msgstr ""
+
+#: addons/widgets/features-box.php:235
+msgid "Expert Consultation"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:203
+msgid "Expert Consultations"
+msgstr ""
+
+#: addons/widgets/bizino-team.php:117
+msgid "Facebook Link"
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:45
+msgid "Faq Items"
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:86
+msgid "Faq List"
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:52
+msgid "FAQ Style"
+msgstr ""
+
+#: addons/widgets/features-box.php:39 addons/widgets/features-box.php:128
+msgid "Features"
+msgstr ""
+
+#: addons/widgets/features-box.php:46
+msgid "Features Style"
+msgstr ""
+
+#: addons/widgets/features-box.php:355
+msgid "Feb, 2022"
+msgstr ""
+
+#: addons/widgets/bizino-service-box.php:58
+msgid "Finance & Restructuring"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:193
+msgid "Financial Strategy Consultant"
+msgstr ""
+
+#: addons/widgets/bizino-testimonial.php:106 addons/widgets/rating.php:55
+msgid "Five Star"
+msgstr ""
+
+#: inc/builder/builder.php:189 inc/builder/builder.php:190
+#: inc/builder/builder.php:192
+msgid "Footer"
+msgstr ""
+
+#: inc/builder/builder.php:97 inc/builder/builder.php:174
+#: inc/builder/builder.php:174
+msgid "Footer Builder"
+msgstr ""
+
+#: inc/builder/builder.php:106
+msgid "Footer Name"
+msgstr ""
+
+#: inc/builder/builder.php:75
+msgid "Footer Option"
+msgstr ""
+
+#: inc/builder/builder.php:93
+msgid "Footer Style"
+msgstr ""
+
+#: addons/widgets/bizino-testimonial.php:105 addons/widgets/rating.php:54
+msgid "Four Star"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:422
+msgid "From Only"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:158 addons/widgets/bizino-package.php:281
+msgid "Full Business Services"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:44
+#: addons/widgets/bizino-new-gallery.php:38
+msgid "Gallery"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:87
+msgid "Gallery Icon image"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:104
+#: addons/widgets/bizino-new-gallery.php:48
+msgid "Gallery image"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:113
+#: addons/widgets/bizino-new-gallery.php:57
+msgid "Gallery Image Url"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:81 addons/widgets/bizino-gallery.php:222
+msgid "Gallery Item"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:51
+msgid "Gallery Style"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:183
+msgid "Gallery Subtitle Color"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:195
+msgid "Gallery Subtitle Typography"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:133
+#: addons/widgets/bizino-single-team.php:140 addons/widgets/bizino-team.php:244
+msgid "Genaral"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:397
+#: addons/widgets/bizino-instagram-gallery.php:98
+#: addons/widgets/bizino-new-testimonial.php:134
+#: addons/widgets/bizino-testimonial.php:164
+#: addons/widgets/bizino-working-process.php:192
+msgid "General"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:126
+msgid "General Styling"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:215
+#: addons/widgets/bizino-working-process.php:74
+msgid "GET AND AMAZING"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:84
+msgid "Get Directions"
+msgstr ""
+
+#: addons/widgets/bizino-work-approach.php:110
+msgid "Get Final Results"
+msgstr ""
+
+#: addons/header/header.php:582 addons/header/header.php:697
+#: addons/header/header.php:799
+msgid "Get In Touch:"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:222
+#: addons/widgets/bizino-working-process.php:82
+msgid "Get Right Solution for Your Business"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:83
+msgid "GET THE BEST SOLUTION FROM US"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:210
+msgid "Google"
+msgstr ""
+
+#: addons/widgets/bizino-team.php:145
+msgid "Google Link"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:51
+msgid "Grid Style"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:196
+msgid "Growth Marketing Consultant"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:51
+msgid "HaarMax Salon"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:96 addons/widgets/bizino-counter.php:111
+msgid "Happy client's"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:37 addons/header/header.php:46
+#: inc/builder/builder.php:221 inc/builder/builder.php:222
+#: inc/builder/builder.php:224
+msgid "Header"
+msgstr ""
+
+#: inc/builder/builder.php:53 inc/builder/builder.php:175
+#: inc/builder/builder.php:175
+msgid "Header Builder"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:150
+msgid "Header Color"
+msgstr ""
+
+#: inc/builder/builder.php:62
+msgid "Header Name"
+msgstr ""
+
+#: inc/builder/builder.php:40 inc/builder/builder.php:49
+msgid "Header Option"
+msgstr ""
+
+#: addons/header/header.php:409
+msgid "Height"
+msgstr ""
+
+#: addons/widgets/features-box.php:286
+msgid "Hide"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:42
+msgid "History Sections"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:23
+msgid "History Slider"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:140
+#: addons/widgets/bizino-single-team.php:147 addons/widgets/bizino-team.php:251
+msgid "Hover Color"
+msgstr ""
+
+#: addons/header/header.php:134 addons/header/header.php:199
+#: addons/widgets/bizino-button.php:86 addons/widgets/bizino-cta.php:95
+#: addons/widgets/bizino-cta.php:176 addons/widgets/bizino-gallery.php:115
+#: addons/widgets/bizino-gallery.php:134 addons/widgets/bizino-gallery.php:153
+#: addons/widgets/bizino-gallery.php:172 addons/widgets/bizino-gallery.php:294
+#: addons/widgets/bizino-new-gallery.php:59
+#: addons/widgets/bizino-new-team-member.php:109
+#: addons/widgets/bizino-right-choice.php:85
+#: addons/widgets/bizino-single-team.php:64
+#: addons/widgets/bizino-single-team.php:96 addons/widgets/bizino-team.php:95
+#: addons/widgets/bizino-team.php:119 addons/widgets/bizino-team.php:133
+#: addons/widgets/bizino-team.php:147 addons/widgets/image-with-video.php:106
+#: addons/widgets/social-media.php:70
+msgid "https://your-link.com"
+msgstr ""
+
+#: addons/header/header.php:333 addons/widgets/social-media.php:133
+msgid "Icon Background Color"
+msgstr ""
+
+#: addons/widgets/social-media.php:144
+msgid "Icon Background Hover Color"
+msgstr ""
+
+#: addons/widgets/bizino-instagram-gallery.php:106
+#: addons/widgets/bizino-newsletter.php:272 addons/widgets/social-media.php:111
+msgid "Icon Color"
+msgstr ""
+
+#: addons/widgets/social-media.php:122
+msgid "Icon Hover Color"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:54
+#: addons/widgets/bizino-work-approach.php:73
+msgid "Icon image"
+msgstr ""
+
+#: addons/header/header.php:343
+msgid "Icon Shake Color"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:108 addons/widgets/bizino-gallery.php:303
+msgid "ID"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:283
+#: addons/widgets/bizino-right-choice.php:100
+#: addons/widgets/image-with-video.php:45
+msgid "Image"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:62
+msgid "Image Link"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:292
+msgid "Image Url"
+msgstr ""
+
+#: addons/widgets/section-title.php:126
+msgid ""
+"In today’s world, building a business also means you’ll need a strong\n"
+"                website and social media presence. These can help you learn "
+"your customers better. With them, you can\n"
+"                even request customers’ email addresses so you can reach "
+"them directly..."
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:96
+msgid "Includes Plan :"
+msgstr ""
+
+#: addons/header/header.php:88
+msgid "info@domain.com"
+msgstr ""
+
+#: addons/widgets/bizino-instagram-gallery.php:24
+#: addons/widgets/bizino-instagram-gallery.php:43
+msgid "Instagram Gallery"
+msgstr ""
+
+#: addons/widgets/bizino-instagram-gallery.php:65
+msgid "Instagram Gallery Image"
+msgstr ""
+
+#: addons/widgets/bizino-instagram-gallery.php:50
+msgid "Instagram Style"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:106
+msgid "Interactive Growing Company From Startup"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:134
+msgid "Intro"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:274
+msgid "Item Category"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:266
+msgid "Item Title"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:312
+msgid "Items"
+msgstr ""
+
+#: addons/widgets/features-box.php:374
+msgid "John Roselina"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:69
+msgid "JR Shawon"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:88 addons/widgets/bizino-counter.php:110
+msgid "K"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:111
+msgid "Label Color"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:131
+msgid "Label Margin"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:143
+msgid "Label Padding"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:103
+msgid "Label Styling"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:123
+msgid "Label Typography"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:199
+msgid "Latest Coding"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:112
+msgid "Latest Trend"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:55 addons/widgets/bizino-cta.php:55
+#: addons/widgets/image-with-video.php:52
+msgid "Layout Styles"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:122
+msgid "Learn More"
+msgstr ""
+
+#: addons/widgets/bizino-button.php:102 addons/widgets/section-title.php:139
+msgid "Left"
+msgstr ""
+
+#: addons/widgets/section-title.php:58
+msgid "Line Button"
+msgstr ""
+
+#: addons/header/bizino-mobile-menu.php:56 addons/header/header.php:132
+#: addons/header/header.php:197 addons/widgets/bizino-button.php:84
+#: addons/widgets/bizino-right-choice.php:83 addons/widgets/bizino-team.php:93
+#: addons/widgets/social-media.php:68
+msgid "Link"
+msgstr ""
+
+#: addons/widgets/features-box.php:137
+msgid "Link On/Off"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:131
+msgid "LKK Business Care"
+msgstr ""
+
+#: addons/header/header.php:77
+msgid "Location Text"
+msgstr ""
+
+#: addons/widgets/bizino-logo-carousel.php:24
+#: addons/widgets/bizino-logo-carousel.php:43
+msgid "Logo Carousel"
+msgstr ""
+
+#: addons/widgets/bizino-logo-carousel.php:52
+msgid "Logo Carousel image"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:104
+msgid ""
+"Lorem ipm dolor amet, consectetur magm maiores.Ipsa dolor sit ilmesy magnam "
+"maores."
+msgstr ""
+
+#: addons/widgets/bizino-testimonial.php:92
+#: addons/widgets/bizino-testimonial.php:120
+#: addons/widgets/bizino-testimonial.php:125
+#: addons/widgets/bizino-testimonial.php:130
+msgid ""
+"Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod "
+"tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, "
+"quis nostrud exercitation ullamco "
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:126
+msgid "Loyal Employees"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:115
+msgid "M"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:94
+msgid "Mail info:"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:70
+msgid "Main Description"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:62 addons/widgets/bizino-gallery.php:124
+#: addons/widgets/bizino-new-gallery.php:68
+msgid "Main Title"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:132
+msgid "Main Title Url 1"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:112
+msgid "Make Active?"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:114
+msgid "Manage Your Business & Guide To Build"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:120
+msgid "Managment"
+msgstr ""
+
+#: addons/widgets/image-with-video.php:183
+msgid "Margin"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:80
+msgid "Market evolve comping supply chains without virtual resourc. "
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:233 addons/widgets/bizino-gallery.php:245
+#: addons/widgets/bizino-gallery.php:248 addons/widgets/bizino-gallery.php:251
+#: addons/widgets/bizino-gallery.php:254 addons/widgets/bizino-gallery.php:268
+#: addons/widgets/bizino-gallery.php:276 addons/widgets/bizino-gallery.php:317
+#: addons/widgets/bizino-gallery.php:320 addons/widgets/bizino-gallery.php:323
+#: addons/widgets/bizino-gallery.php:326 addons/widgets/features-box.php:113
+msgid "Marketing"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:164 addons/widgets/features-box.php:197
+#: addons/widgets/features-box.php:329
+msgid ""
+"Markets evolve compelling supply chains without virtual resources. empowered "
+"customer service for reliable."
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:89
+#: addons/widgets/bizino-testimonial.php:119
+msgid "Marko Polo"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:104
+#: addons/header/bizino-mobile-menu.php:66
+msgid "Menu Background Color"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:82 addons/header/header.php:355
+msgid "Menu Color"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:115
+msgid "Menu Hover Background Color"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:93 addons/header/header.php:365
+msgid "Menu Hover Color"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:144 addons/header/header.php:385
+msgid "Menu Margin"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:156 addons/header/header.php:397
+msgid "Menu Padding"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:127 addons/header/header.php:377
+msgid "Menu Typography"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:136
+msgid "Menu Typography Hover"
+msgstr ""
+
+#: addons/header/header.php:284
+msgid "Menubar Styling"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:285
+msgid "Meta"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:293
+msgid "Meta Color"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:305
+msgid "Meta Typography"
+msgstr ""
+
+#: inc/widgets/contact-info-widget.php:116
+msgid "Mobile :"
+msgstr ""
+
+#: addons/header/bizino-mobile-menu.php:45
+msgid "Mobile Logo"
+msgstr ""
+
+#: addons/header/bizino-mobile-menu.php:21
+#: addons/header/bizino-mobile-menu.php:37
+msgid "Mobile Menu"
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:97
+msgid "Modules Together for Establishing"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:232
+msgid "Monthly Plan"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:239
+msgid "Monthly Price Save"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:247
+msgid "Monthly Price Title"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:220
+msgid "Monthly Section"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:67
+#: addons/widgets/bizino-new-team-member.php:78
+#: addons/widgets/bizino-single-team.php:84 addons/widgets/bizino-team.php:67
+msgid "Name"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:240
+msgid "Nav"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:231
+msgid "Nav Title"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:47
+msgid "NEED HELP NOW?"
+msgstr ""
+
+#: inc/builder/builder.php:195
+msgid "New Footer"
+msgstr ""
+
+#: inc/builder/builder.php:227
+msgid "New Header"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:23
+msgid "New Testimonial Slider"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:24
+#: addons/widgets/bizino-newsletter.php:43
+msgid "Newsletter"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:92
+msgid "Newsletter Placeholder Text"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:51
+msgid "Newsletter Style"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:164 addons/widgets/bizino-gallery.php:93
+#: addons/widgets/bizino-gallery.php:349
+#: addons/widgets/bizino-new-testimonial.php:124
+#: addons/widgets/bizino-pricing-plan.php:115
+#: addons/widgets/bizino-testimonial.php:154
+#: addons/widgets/features-box.php:140 addons/widgets/image-with-video.php:95
+#: addons/widgets/section-title.php:61 inc/builder/builder.php:85
+msgid "No"
+msgstr ""
+
+#: inc/builder/builder.php:202
+msgid "No Footer found in Trash."
+msgstr ""
+
+#: inc/builder/builder.php:201
+msgid "No Footer found."
+msgstr ""
+
+#: inc/builder/builder.php:234
+msgid "No Header found in Trash."
+msgstr ""
+
+#: inc/builder/builder.php:233
+msgid "No Header found."
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:65
+msgid "No of Post to show"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:412 addons/widgets/bizino-package.php:631
+msgid "Offer Rounded Background Color"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:404 addons/widgets/bizino-package.php:623
+msgid "Offer Styling"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:653
+msgid "Offer Text Color"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:665
+msgid "Offer Text Typography"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:65 addons/widgets/bizino-contact.php:86
+msgid "Office Address:"
+msgstr ""
+
+#: addons/widgets/section-title.php:72
+msgid "One Of The Best Business Advice Agency..."
+msgstr ""
+
+#: addons/widgets/bizino-testimonial.php:102 addons/widgets/rating.php:51
+msgid "One Star"
+msgstr ""
+
+#: addons/widgets/features-box.php:306
+msgid "Online Business Growth"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:115
+msgid "Online Growth"
+msgstr ""
+
+#: addons/widgets/features-box.php:297
+msgid "Online Topic, Business"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:92
+msgid "Order"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:105
+msgid "Order By"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:279
+#: addons/widgets/bizino-working-process.php:151
+msgid "Our Goals"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:196
+#: addons/widgets/bizino-about-us.php:273
+#: addons/widgets/bizino-working-process.php:55
+#: addons/widgets/bizino-working-process.php:145
+msgid "Our Mission"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:276
+#: addons/widgets/bizino-working-process.php:148
+msgid "Our Vision"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:200
+msgid "Overlay Background Color"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:405
+#: addons/widgets/bizino-instagram-gallery.php:116
+msgid "Overlay bg Color"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:45
+msgid "Package"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:94
+msgid "Package For Your New Services"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:156 addons/widgets/bizino-package.php:279
+msgid "Package Offer"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:140 addons/widgets/bizino-package.php:263
+msgid "Package Price"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:255 addons/widgets/bizino-package.php:368
+msgid "Package Price Currency"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:148 addons/widgets/bizino-package.php:271
+msgid "Package Price Duration"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:115
+msgid "Package Section"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:52
+msgid "Package Style"
+msgstr ""
+
+#: inc/builder/builder.php:200
+msgid "Parent Footer:"
+msgstr ""
+
+#: inc/builder/builder.php:232
+msgid "Parent Header:"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:64
+msgid "PERFECT TO GET STARTED"
+msgstr ""
+
+#: addons/header/header.php:292
+msgid "Phone Color"
+msgstr ""
+
+#: addons/header/header.php:302
+msgid "Phone Hover Color"
+msgstr ""
+
+#: addons/header/header.php:322
+msgid "Phone Icon Color"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:108
+msgid "Phone Icon Image"
+msgstr ""
+
+#: addons/header/header.php:98 addons/widgets/bizino-single-team.php:160
+#: addons/widgets/bizino-team.php:264
+msgid "Phone Image"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:54
+#: addons/widgets/bizino-single-team.php:127
+msgid "Phone Number"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:45
+msgid "Phone Number text"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:117
+msgid "Phone Text"
+msgstr ""
+
+#: addons/header/header.php:314
+msgid "Phone Typography"
+msgstr ""
+
+#: addons/widgets/features-box.php:109
+msgid "Photography"
+msgstr ""
+
+#: addons/addons.php:206 addons/widgets/bizino-gallery.php:200
+msgid "PHP"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:72
+msgid "power of choice is untrammelled and when nothing prevents"
+msgstr ""
+
+#: inc/builder/builder.php:52 inc/builder/builder.php:96
+msgid "Pre Built"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:65
+msgid "Price"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:287
+msgid "Price Color"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:309
+msgid "Price Margin"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:321
+msgid "Price Padding"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:124
+msgid "Price Save"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:279
+msgid "Price Styling"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:673
+msgid "Price Text Color"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:685
+msgid "Price Text Typography"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:132
+msgid "Price Title"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:299
+msgid "Price Typography"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:133
+msgid "Pricing Box Bg Color"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:206
+msgid "Pricing Package Text Color"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:226
+msgid "Pricing Package Text Margin"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:238
+msgid "Pricing Package Text Padding"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:198
+msgid "Pricing Package Text Styling"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:218
+msgid "Pricing Package Text Typography"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:22
+#: addons/widgets/bizino-pricing-plan.php:38
+msgid "Pricing Plan"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:70
+msgid "Pricing Plan Amount"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:78
+msgid "Pricing Plan Button Text"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:86
+msgid "Pricing Plan Button URL?"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:102
+msgid "Pricing Plan Description"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:45
+msgid "Pricing Plan image"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:54
+msgid "Pricing Plan Name"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:62
+msgid "Pricing Plan Subtext"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:94
+msgid "Pricing Plan Subtitle"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:111
+msgid "Product Design"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:107
+msgid "Profile Link"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:116
+msgid "Project Complete"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:297
+msgid "Purchase Plan"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:112
+msgid "Random"
+msgstr ""
+
+#: addons/widgets/bizino-testimonial.php:98 addons/widgets/rating.php:21
+#: addons/widgets/rating.php:40 addons/widgets/rating.php:47
+msgid "Rating"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:643 addons/widgets/bizino-cta-box.php:89
+msgid "Read More"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:164 addons/widgets/bizino-gallery.php:190
+msgid "Research"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:162
+#: addons/widgets/bizino-about-us.php:175
+msgid "Research your niche and competitors"
+msgstr ""
+
+#: addons/widgets/features-box.php:283
+msgid "Reverse Style?"
+msgstr ""
+
+#: addons/widgets/bizino-button.php:110 addons/widgets/section-title.php:147
+msgid "Right"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:44
+#: addons/widgets/bizino-right-choice.php:114
+msgid "Right Choice"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:80
+#: addons/widgets/bizino-new-team-member.php:127
+msgid "Rodja Hartmann"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:86
+msgid "Romina Roman"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:68
+#: addons/widgets/bizino-testimonial.php:76
+msgid "Rubaida Kanom"
+msgstr ""
+
+#: addons/widgets/bizino-right-choice.php:119
+#: addons/widgets/bizino-service.php:79 addons/widgets/bizino-team.php:69
+msgid "Safe Cleaning Supplies"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:65
+msgid "Salon Address"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:41
+msgid "Salon Info Box"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:49
+msgid "Salon Label"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:57
+msgid "Salon name"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:74
+msgid "Salon Phone Number"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:354
+msgid "Save 18%"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:126 addons/widgets/bizino-package.php:241
+msgid "Save 20%"
+msgstr ""
+
+#: inc/builder/builder.php:199
+msgid "Search Footer"
+msgstr ""
+
+#: inc/builder/builder.php:231
+msgid "Search Header"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:65
+msgid "Search Here..."
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:63
+msgid "Search Placeholder Text"
+msgstr ""
+
+#: addons/widgets/section-title.php:124
+msgid "Section Description"
+msgstr ""
+
+#: addons/widgets/section-title.php:314
+msgid "Section Description Color"
+msgstr ""
+
+#: addons/widgets/section-title.php:340
+msgid "Section Description Margin"
+msgstr ""
+
+#: addons/widgets/section-title.php:355
+msgid "Section Description Padding"
+msgstr ""
+
+#: addons/widgets/section-title.php:329
+msgid "Section Description Typography"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:74
+msgid "Section Info"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:76
+msgid "Section Sub Title"
+msgstr ""
+
+#: addons/widgets/section-title.php:95
+msgid "Section Subtitle"
+msgstr ""
+
+#: addons/widgets/section-title.php:257
+msgid "Section Subtitle Color"
+msgstr ""
+
+#: addons/widgets/section-title.php:283
+msgid "Section Subtitle Margin"
+msgstr ""
+
+#: addons/widgets/section-title.php:298
+msgid "Section Subtitle Padding"
+msgstr ""
+
+#: addons/widgets/section-title.php:272
+msgid "Section Subtitle Typography"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:67 addons/widgets/bizino-newsletter.php:65
+#: addons/widgets/section-title.php:21 addons/widgets/section-title.php:37
+#: addons/widgets/section-title.php:70
+msgid "Section Title"
+msgstr ""
+
+#: addons/widgets/section-title.php:188
+msgid "Section Title Color"
+msgstr ""
+
+#: addons/widgets/section-title.php:214
+msgid "Section Title Margin"
+msgstr ""
+
+#: addons/widgets/section-title.php:229
+msgid "Section Title Padding"
+msgstr ""
+
+#: addons/widgets/section-title.php:165
+msgid "Section Title Style"
+msgstr ""
+
+#: addons/widgets/section-title.php:203
+msgid "Section Title Typography"
+msgstr ""
+
+#: addons/widgets/section-title.php:173
+msgid "Section Top Line Color"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:128
+msgid "Security Update"
+msgstr ""
+
+#: addons/widgets/bizino-work-approach.php:84
+#: addons/widgets/bizino-work-approach.php:98
+msgid "Select For Your Service"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:208
+msgid "SEO Optimization"
+msgstr ""
+
+#: addons/widgets/bizino-service-box.php:86
+msgid "Service BG Color"
+msgstr ""
+
+#: addons/widgets/bizino-service-box.php:22
+#: addons/widgets/bizino-service-box.php:38
+msgid "Service Box"
+msgstr ""
+
+#: addons/widgets/bizino-service-box.php:65
+msgid "Service Details URL?"
+msgstr ""
+
+#: addons/widgets/bizino-service-box.php:46
+msgid "Service Image"
+msgstr ""
+
+#: addons/widgets/bizino-service-box.php:56
+msgid "Service Title"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:44
+msgid "Services"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:112
+msgid "Services Active"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:185 addons/widgets/features-box.php:218
+msgid "Services List"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:51
+msgid "Services Style"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:104
+msgid "Set Description"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:708 addons/widgets/features-box.php:631
+msgid "Shape Color"
+msgstr ""
+
+#: addons/widgets/features-box.php:641
+msgid "Shape Delay"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:161 addons/widgets/features-box.php:194
+#: addons/widgets/features-box.php:326
+msgid "Short Descriptions"
+msgstr ""
+
+#: addons/widgets/features-box.php:285
+msgid "Show"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:290
+msgid "show/hide button"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:147
+msgid "Sign Image"
+msgstr ""
+
+#: addons/widgets/features-box.php:64
+msgid "Skill"
+msgstr ""
+
+#: addons/widgets/features-box.php:100
+msgid "Skill List"
+msgstr ""
+
+#: addons/widgets/features-box.php:419
+msgid "Slide Lg To Show"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:179 addons/widgets/bizino-blog.php:198
+#: addons/widgets/bizino-logo-carousel.php:128
+#: addons/widgets/bizino-new-team-member.php:165
+#: addons/widgets/bizino-service.php:248 addons/widgets/bizino-team.php:202
+#: addons/widgets/features-box.php:438
+msgid "Slide Md To Show"
+msgstr ""
+
+#: addons/widgets/bizino-logo-carousel.php:147
+#: addons/widgets/bizino-new-team-member.php:184
+#: addons/widgets/bizino-team.php:221 addons/widgets/features-box.php:457
+msgid "Slide Sm To Show"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:160 addons/widgets/bizino-gallery.php:357
+#: addons/widgets/bizino-logo-carousel.php:109
+#: addons/widgets/bizino-new-team-member.php:146
+#: addons/widgets/bizino-service.php:229 addons/widgets/bizino-team.php:183
+#: addons/widgets/bizino-working-process.php:171
+#: addons/widgets/features-box.php:400
+msgid "Slide To Show"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:376
+msgid "Slide XS To Show"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:153 addons/widgets/bizino-gallery.php:338
+#: addons/widgets/bizino-logo-carousel.php:102
+#: addons/widgets/bizino-new-team-member.php:139
+#: addons/widgets/bizino-new-testimonial.php:113
+#: addons/widgets/bizino-service.php:221 addons/widgets/bizino-team.php:176
+#: addons/widgets/bizino-testimonial.php:143
+#: addons/widgets/bizino-working-process.php:164
+#: addons/widgets/features-box.php:392
+msgid "Slider Control"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:50
+msgid "Slider Style"
+msgstr ""
+
+#: addons/widgets/bizino-contact.php:81 addons/widgets/bizino-counter.php:104
+#: addons/widgets/bizino-gallery.php:183 addons/widgets/bizino-history.php:84
+#: addons/widgets/bizino-instagram-gallery.php:76
+#: addons/widgets/bizino-logo-carousel.php:79
+#: addons/widgets/bizino-new-gallery.php:98
+#: addons/widgets/bizino-new-testimonial.php:84
+#: addons/widgets/bizino-testimonial.php:114
+#: addons/widgets/bizino-work-approach.php:92
+#: addons/widgets/bizino-working-process.php:140
+msgid "Slides"
+msgstr ""
+
+#: addons/header/header.php:120 addons/header/header.php:148
+#: addons/widgets/social-media.php:56 addons/widgets/social-media.php:84
+msgid "Social Icon"
+msgstr ""
+
+#: addons/header/header.php:260
+msgid "Social Icon Color"
+msgstr ""
+
+#: addons/header/header.php:271
+msgid "Social Icon Hover Color"
+msgstr ""
+
+#: addons/widgets/social-media.php:45
+msgid "Social Media"
+msgstr ""
+
+#: addons/widgets/social-media.php:103
+msgid "Social Media Styling"
+msgstr ""
+
+#: inc/bizinoajax.php:58
+msgid "Sorry something went wrong."
+msgstr ""
+
+#: addons/widgets/bizino-package.php:249
+msgid "Standard"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:87
+msgid "Start A Project"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:141 addons/widgets/bizino-service.php:190
+msgid "Start From Scratch To Business Care"
+msgstr ""
+
+#: addons/widgets/bizino-work-approach.php:102
+msgid "Started Your Service"
+msgstr ""
+
+#: addons/header/header.php:54
+msgid "Style"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:57 addons/widgets/bizino-button.php:58
+#: addons/widgets/bizino-service.php:58 addons/widgets/features-box.php:53
+msgid "Style Four"
+msgstr ""
+
+#: addons/header/header.php:57 addons/widgets/bizino-about-us.php:59
+#: addons/widgets/bizino-blog.php:54 addons/widgets/bizino-button.php:55
+#: addons/widgets/bizino-counter.php:56 addons/widgets/bizino-cta-box.php:50
+#: addons/widgets/bizino-cta.php:59 addons/widgets/bizino-faq.php:56
+#: addons/widgets/bizino-gallery.php:55
+#: addons/widgets/bizino-instagram-gallery.php:54
+#: addons/widgets/bizino-newsletter.php:55 addons/widgets/bizino-package.php:56
+#: addons/widgets/bizino-service.php:55 addons/widgets/bizino-team.php:55
+#: addons/widgets/features-box.php:50 addons/widgets/image-with-video.php:56
+#: addons/widgets/section-title.php:49
+msgid "Style One"
+msgstr ""
+
+#: addons/header/header.php:59 addons/widgets/bizino-blog.php:56
+#: addons/widgets/bizino-button.php:57 addons/widgets/bizino-newsletter.php:57
+#: addons/widgets/bizino-service.php:57 addons/widgets/features-box.php:52
+msgid "Style Three"
+msgstr ""
+
+#: addons/header/header.php:58 addons/widgets/bizino-about-us.php:60
+#: addons/widgets/bizino-blog.php:55 addons/widgets/bizino-button.php:56
+#: addons/widgets/bizino-counter.php:57 addons/widgets/bizino-cta-box.php:51
+#: addons/widgets/bizino-cta.php:60 addons/widgets/bizino-faq.php:57
+#: addons/widgets/bizino-gallery.php:56
+#: addons/widgets/bizino-instagram-gallery.php:55
+#: addons/widgets/bizino-newsletter.php:56 addons/widgets/bizino-package.php:57
+#: addons/widgets/bizino-service.php:56 addons/widgets/bizino-team.php:56
+#: addons/widgets/features-box.php:51 addons/widgets/image-with-video.php:57
+#: addons/widgets/section-title.php:50
+msgid "Style Two"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:232
+msgid "Sub Title Color Hover"
+msgstr ""
+
+#: addons/widgets/section-title.php:104
+msgid "Subitle Tag"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:85
+msgid "Subscribe"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:77
+msgid "Subscribe and get latest news and updates."
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:252
+msgid "Subscribe Box Styling"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:68
+msgid "Subscribe To Newsletter"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:80 addons/widgets/features-box.php:294
+msgid "Subtitle"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:171 addons/widgets/features-box.php:541
+msgid "SubTitle Color"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:302 addons/widgets/bizino-package.php:455
+msgid "Subtitle Color"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:191
+msgid "SubTitle Margin"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:322 addons/widgets/bizino-package.php:475
+msgid "Subtitle Margin"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:203
+msgid "SubTitle Padding"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:334 addons/widgets/bizino-package.php:487
+msgid "Subtitle Padding"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:163
+msgid "SubTitle Styling"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:294 addons/widgets/bizino-package.php:446
+msgid "Subtitle Styling"
+msgstr ""
+
+#: addons/widgets/bizino-cta-box.php:183
+msgid "SubTitle Typography"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:314 addons/widgets/bizino-package.php:467
+#: addons/widgets/features-box.php:552
+msgid "Subtitle Typography"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:145 addons/widgets/bizino-gallery.php:189
+#: addons/widgets/bizino-new-gallery.php:79
+msgid "Support"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:227
+#: addons/widgets/bizino-about-us.php:234
+#: addons/widgets/bizino-working-process.php:88
+msgid "Tab Details Info"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:96
+msgid "Tab Details List 1"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:104
+msgid "Tab Details List 2"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:112
+msgid "Tab Details List 3"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:213
+#: addons/widgets/bizino-working-process.php:72
+msgid "Tab Details Subtitle"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:220
+#: addons/widgets/bizino-working-process.php:80
+msgid "Tab Details Title"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:170
+#: addons/widgets/bizino-about-us.php:268
+msgid "Tab list"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:202
+#: addons/widgets/bizino-working-process.php:61
+msgid "Tab Thumb Image"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:194
+#: addons/widgets/bizino-working-process.php:53
+msgid "Tab Title"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:314
+msgid "Take 2 Price Item"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:183
+msgid "Take 4 Price Item"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:119
+msgid "TBC Pvt. Limited"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:38
+#: addons/widgets/bizino-single-team.php:43 addons/widgets/bizino-team.php:44
+msgid "Team"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:61
+#: addons/widgets/bizino-team.php:107
+msgid "Team Image"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:122
+#: addons/widgets/bizino-team.php:159
+msgid "Team Member"
+msgstr ""
+
+#: addons/widgets/bizino-single-team.php:52
+msgid "Team Member Image"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:46
+#: addons/widgets/bizino-team.php:51
+msgid "Team Style"
+msgstr ""
+
+#: addons/widgets/bizino-salon-infobox.php:76
+msgid "Tel: 703-261-6660"
+msgstr ""
+
+#: addons/widgets/bizino-testimonial.php:181
+msgid "Testimonial Background Color"
+msgstr ""
+
+#: addons/widgets/bizino-testimonial.php:65
+#: addons/widgets/bizino-testimonial.php:171
+msgid "Testimonial Image Icon"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:39
+#: addons/widgets/bizino-testimonial.php:26
+#: addons/widgets/bizino-testimonial.php:45
+msgid "Testimonial Slider"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:142
+#: addons/widgets/bizino-testimonial.php:201
+msgid "Testimonial Star Color"
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:76
+msgid "Text"
+msgstr ""
+
+#: addons/header/header.php:481 addons/widgets/bizino-about-us.php:483
+#: addons/widgets/bizino-button.php:177
+#: addons/widgets/bizino-right-choice.php:384
+msgid "Text Color"
+msgstr ""
+
+#: addons/header/header.php:492 addons/widgets/bizino-about-us.php:493
+#: addons/widgets/bizino-button.php:187
+#: addons/widgets/bizino-right-choice.php:394
+msgid "Text Hover Color"
+msgstr ""
+
+#: inc/bizinoajax.php:53
+msgid "Thank you, you have been added to our mailing list."
+msgstr ""
+
+#: inc/bizinoajax.php:56
+msgid "This Email address is already exists."
+msgstr ""
+
+#. Description of the plugin
+msgid "This is a helper plugin of bizino theme"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:99
+msgid "Thomas Muller"
+msgstr ""
+
+#: addons/widgets/bizino-testimonial.php:104 addons/widgets/rating.php:53
+msgid "Three Star"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:110 addons/widgets/bizino-blog.php:219
+#: addons/widgets/bizino-faq.php:67 addons/widgets/bizino-faq.php:113
+#: addons/widgets/bizino-gallery.php:418
+#: addons/widgets/bizino-new-gallery.php:144
+#: addons/widgets/bizino-package.php:91 addons/widgets/bizino-package.php:229
+#: addons/widgets/bizino-package.php:342
+#: addons/widgets/bizino-right-choice.php:51
+#: addons/widgets/bizino-service.php:77 addons/widgets/bizino-service.php:138
+#: addons/widgets/bizino-working-process.php:213
+#: addons/widgets/features-box.php:75 addons/widgets/features-box.php:171
+#: addons/widgets/features-box.php:303
+msgid "Title"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:143
+#: addons/widgets/bizino-new-gallery.php:77
+msgid "Title 2"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:162
+msgid "Title 3"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:357 addons/widgets/bizino-blog.php:227
+#: addons/widgets/bizino-contact.php:116 addons/widgets/bizino-counter.php:147
+#: addons/widgets/bizino-cta-box.php:118 addons/widgets/bizino-gallery.php:426
+#: addons/widgets/bizino-new-gallery.php:152
+#: addons/widgets/bizino-new-team-member.php:213
+#: addons/widgets/bizino-newsletter.php:147
+#: addons/widgets/bizino-package.php:510
+#: addons/widgets/bizino-pricing-plan.php:153
+#: addons/widgets/bizino-right-choice.php:173
+#: addons/widgets/bizino-salon-infobox.php:164
+#: addons/widgets/bizino-service-box.php:97
+#: addons/widgets/bizino-service.php:279
+#: addons/widgets/bizino-single-team.php:182 addons/widgets/bizino-team.php:286
+#: addons/widgets/bizino-work-approach.php:131
+#: addons/widgets/bizino-working-process.php:221
+#: addons/widgets/features-box.php:486 addons/widgets/features-box.php:559
+msgid "Title Color"
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:121
+msgid "Title Color Active"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:238
+msgid "Title Color Hover"
+msgstr ""
+
+#: addons/widgets/bizino-new-team-member.php:223
+#: addons/widgets/bizino-service-box.php:108
+#: addons/widgets/bizino-single-team.php:192 addons/widgets/bizino-team.php:296
+msgid "Title Hover Color"
+msgstr ""
+
+#: addons/widgets/bizino-blog.php:74
+msgid "Title Length"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:88 addons/widgets/bizino-service.php:147
+#: addons/widgets/bizino-single-team.php:94 addons/widgets/features-box.php:180
+#: addons/widgets/features-box.php:312
+msgid "Title Link"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:377 addons/widgets/bizino-blog.php:258
+#: addons/widgets/bizino-contact.php:136 addons/widgets/bizino-counter.php:167
+#: addons/widgets/bizino-cta-box.php:138 addons/widgets/bizino-gallery.php:446
+#: addons/widgets/bizino-new-gallery.php:172
+#: addons/widgets/bizino-new-team-member.php:243
+#: addons/widgets/bizino-newsletter.php:168
+#: addons/widgets/bizino-package.php:530
+#: addons/widgets/bizino-pricing-plan.php:173
+#: addons/widgets/bizino-right-choice.php:195
+#: addons/widgets/bizino-salon-infobox.php:184
+#: addons/widgets/bizino-service-box.php:128
+#: addons/widgets/bizino-service.php:302
+#: addons/widgets/bizino-single-team.php:212 addons/widgets/bizino-team.php:316
+#: addons/widgets/bizino-work-approach.php:151
+#: addons/widgets/bizino-working-process.php:252
+#: addons/widgets/features-box.php:506
+msgid "Title Margin"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:389 addons/widgets/bizino-blog.php:270
+#: addons/widgets/bizino-contact.php:148 addons/widgets/bizino-counter.php:179
+#: addons/widgets/bizino-cta-box.php:150
+#: addons/widgets/bizino-new-team-member.php:255
+#: addons/widgets/bizino-newsletter.php:180
+#: addons/widgets/bizino-package.php:542
+#: addons/widgets/bizino-pricing-plan.php:185
+#: addons/widgets/bizino-right-choice.php:207
+#: addons/widgets/bizino-salon-infobox.php:196
+#: addons/widgets/bizino-service-box.php:140
+#: addons/widgets/bizino-single-team.php:224 addons/widgets/bizino-team.php:328
+#: addons/widgets/bizino-work-approach.php:163
+#: addons/widgets/bizino-working-process.php:264
+#: addons/widgets/features-box.php:518
+msgid "Title Padding"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:52 addons/widgets/section-title.php:45
+msgid "Title Style"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:349 addons/widgets/bizino-contact.php:108
+#: addons/widgets/bizino-counter.php:139 addons/widgets/bizino-cta-box.php:110
+#: addons/widgets/bizino-new-team-member.php:205
+#: addons/widgets/bizino-newsletter.php:138
+#: addons/widgets/bizino-package.php:502
+#: addons/widgets/bizino-pricing-plan.php:145
+#: addons/widgets/bizino-right-choice.php:165
+#: addons/widgets/bizino-salon-infobox.php:156
+#: addons/widgets/bizino-service-box.php:78
+#: addons/widgets/bizino-service.php:271
+#: addons/widgets/bizino-single-team.php:174 addons/widgets/bizino-team.php:278
+#: addons/widgets/bizino-work-approach.php:123
+#: addons/widgets/features-box.php:478
+msgid "Title Styling"
+msgstr ""
+
+#: addons/widgets/section-title.php:78
+msgid "Title Tag"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:369 addons/widgets/bizino-blog.php:250
+#: addons/widgets/bizino-contact.php:128 addons/widgets/bizino-counter.php:159
+#: addons/widgets/bizino-cta-box.php:130 addons/widgets/bizino-gallery.php:438
+#: addons/widgets/bizino-new-gallery.php:164
+#: addons/widgets/bizino-new-team-member.php:235
+#: addons/widgets/bizino-newsletter.php:160
+#: addons/widgets/bizino-package.php:522
+#: addons/widgets/bizino-pricing-plan.php:165
+#: addons/widgets/bizino-right-choice.php:185
+#: addons/widgets/bizino-salon-infobox.php:176
+#: addons/widgets/bizino-service-box.php:120
+#: addons/widgets/bizino-service.php:292
+#: addons/widgets/bizino-single-team.php:204 addons/widgets/bizino-team.php:308
+#: addons/widgets/bizino-work-approach.php:143
+#: addons/widgets/bizino-working-process.php:244
+#: addons/widgets/features-box.php:498
+msgid "Title Typography"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:151
+msgid "Title Url 2"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:170
+msgid "Title Url 3"
+msgstr ""
+
+#: addons/widgets/bizino-logo-carousel.php:62
+msgid "Title Url?"
+msgstr ""
+
+#: inc/widgets/contact-info-widget.php:107 inc/widgets/newslatter.php:50
+#: inc/widgets/recent-post-widget.php:132
+msgid "Title:"
+msgstr ""
+
+#: addons/header/bizino-menu-area.php:74
+msgid "Top Level Menu Items"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:90
+msgid "Top On/Off"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:124
+msgid "Top Rated"
+msgstr ""
+
+#: addons/header/header.php:238
+msgid "Topbar Content Color"
+msgstr ""
+
+#: addons/header/header.php:67
+msgid "Topbar Informations"
+msgstr ""
+
+#: addons/header/header.php:214
+msgid "Topbar Styling"
+msgstr ""
+
+#: addons/widgets/bizino-pricing-plan.php:80
+msgid "try 7 days for free"
+msgstr ""
+
+#: addons/widgets/bizino-faq.php:100
+msgid "Turn contribute to Organisational"
+msgstr ""
+
+#: addons/widgets/bizino-team.php:131
+msgid "Twitter Link"
+msgstr ""
+
+#: addons/widgets/bizino-testimonial.php:103 addons/widgets/rating.php:52
+msgid "Two Star"
+msgstr ""
+
+#: addons/header/bizino-mobile-menu.php:59
+msgid "Type Url Here"
+msgstr ""
+
+#: addons/header/header.php:473 addons/widgets/bizino-about-us.php:475
+#: addons/widgets/bizino-button.php:169
+#: addons/widgets/bizino-right-choice.php:376
+msgid "Typography"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:204
+msgid "UI Research"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:116
+msgid "UI/UX Explain"
+msgstr ""
+
+#: addons/widgets/features-box.php:361
+msgid "Upload Author Image"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:128 addons/widgets/features-box.php:161
+msgid "Upload Icon Image"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:209 addons/widgets/features-box.php:335
+msgid "Upload Image"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:66
+msgid "Upload Item Image"
+msgstr ""
+
+#: addons/header/header.php:173
+msgid "Upload Logo"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:123
+msgid "Upload Newsletter BG"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:101
+msgid "Upload Newsletter Image"
+msgstr ""
+
+#: addons/widgets/bizino-newsletter.php:112
+msgid "Upload Newsletter Shape"
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:205
+#: addons/widgets/bizino-working-process.php:64
+msgid "upload tab thumb image"
+msgstr ""
+
+#: addons/widgets/features-box.php:151
+msgid "Upload Thumb Image"
+msgstr ""
+
+#: addons/widgets/features-box.php:84
+msgid "Value"
+msgstr ""
+
+#: addons/widgets/bizino-new-gallery.php:123
+msgid "Vecuro Consulation"
+msgstr ""
+
+#. Author of the plugin
+msgid "Vecurosoft"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:104
+msgid "Video BG 1"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:117
+msgid "Video BG 2"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:161 addons/widgets/image-with-video.php:92
+msgid "Video Button"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:224 addons/widgets/bizino-faq.php:144
+#: addons/widgets/bizino-newsletter.php:319
+#: addons/widgets/image-with-video.php:151
+msgid "Video Button Background Color"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:235 addons/widgets/bizino-faq.php:155
+#: addons/widgets/bizino-newsletter.php:330
+#: addons/widgets/image-with-video.php:162
+msgid "Video Button Background Hover Color"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:202 addons/widgets/bizino-newsletter.php:297
+#: addons/widgets/image-with-video.php:129
+msgid "Video Button Color"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:213 addons/widgets/bizino-faq.php:133
+#: addons/widgets/bizino-newsletter.php:308
+#: addons/widgets/image-with-video.php:140
+msgid "Video Button Hover Color"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:246 addons/widgets/bizino-faq.php:166
+#: addons/widgets/bizino-newsletter.php:341
+#: addons/widgets/image-with-video.php:173
+msgid "Video Button Ripple Effect Color"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:193 addons/widgets/bizino-newsletter.php:288
+#: addons/widgets/image-with-video.php:120
+msgid "Video Button Style"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:174 addons/widgets/image-with-video.php:104
+msgid "Video Link"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:131
+msgid "Video Shape"
+msgstr ""
+
+#: addons/widgets/features-box.php:248
+msgid "View All Services"
+msgstr ""
+
+#: inc/builder/builder.php:197
+msgid "View Footer"
+msgstr ""
+
+#: inc/builder/builder.php:229
+msgid "View Header"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:94
+#: addons/widgets/bizino-testimonial.php:124
+msgid "Vivi Marian"
+msgstr ""
+
+#: addons/widgets/bizino-gallery.php:198
+#: addons/widgets/bizino-new-gallery.php:107
+msgid "Web Development"
+msgstr ""
+
+#: inc/builder/builder.php:181
+msgid "Welcome To Header And Footer Builder Of This Theme"
+msgstr ""
+
+#: addons/widgets/bizino-work-approach.php:25
+#: addons/widgets/bizino-work-approach.php:44
+msgid "Work Approach"
+msgstr ""
+
+#: addons/widgets/bizino-work-approach.php:64
+msgid "Work Step"
+msgstr ""
+
+#: addons/widgets/bizino-working-process.php:25
+#: addons/widgets/bizino-working-process.php:44
+msgid "Working Process"
+msgstr ""
+
+#: addons/widgets/bizino-service.php:90 addons/widgets/bizino-service.php:149
+#: addons/widgets/bizino-service.php:172 addons/widgets/features-box.php:182
+#: addons/widgets/features-box.php:205 addons/widgets/features-box.php:257
+#: addons/widgets/features-box.php:314
+msgid "www.example.com"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:51 addons/widgets/features-box.php:353
+msgid "Year"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:106
+msgid "Year Color"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:126
+msgid "Year Margin"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:138
+msgid "Year Padding"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:98
+msgid "Year Styling"
+msgstr ""
+
+#: addons/widgets/bizino-history.php:118
+msgid "Year Typography"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:345
+msgid "Yearly Plan"
+msgstr ""
+
+#: addons/widgets/bizino-package.php:352
+msgid "Yearly Price Save"
+msgstr ""
+
+#: addons/widgets/bizino-counter.php:121
+msgid "Years Of Designing"
+msgstr ""
+
+#: addons/widgets/bizino-cta.php:163 addons/widgets/bizino-gallery.php:92
+#: addons/widgets/bizino-gallery.php:348
+#: addons/widgets/bizino-new-testimonial.php:123
+#: addons/widgets/bizino-pricing-plan.php:114
+#: addons/widgets/bizino-testimonial.php:153
+#: addons/widgets/features-box.php:139 addons/widgets/image-with-video.php:94
+#: addons/widgets/section-title.php:60 inc/builder/builder.php:84
+msgid "Yes"
+msgstr ""
+
+#: inc/bizinoajax.php:41
+msgid "You are not allowed."
+msgstr ""
+
+#: addons/widgets/bizino-about-us.php:229
+#: addons/widgets/bizino-working-process.php:90
+msgid ""
+"You can’t build a strong business without investing time and money into it. "
+"You’ll also need to promote your business and establish..."
+msgstr ""
+
+#: addons/widgets/bizino-team.php:164
+msgid "Your Name"
+msgstr ""
+
+#: addons/widgets/bizino-new-testimonial.php:60
+#: addons/widgets/bizino-new-testimonial.php:90
+#: addons/widgets/bizino-new-testimonial.php:95
+#: addons/widgets/bizino-new-testimonial.php:100
+msgid ""
+"“We think your skin should look and refshed matter Nourish your outer inner "
+"beauty with our essential oil infused beauty products”"
+msgstr ""

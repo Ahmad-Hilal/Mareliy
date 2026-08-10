@@ -1,0 +1,71 @@
+# WordPress core (if managed separately)
+/wp-admin/
+/wp-includes/
+
+# Configuration files
+wp-config.php
+.htaccess
+
+# Uploads directory (large files, should be synced separately)
+wp-content/uploads/
+wp-content/upgrade/
+
+# Cache and temporary files
+wp-content/cache/
+wp-content/backup-db/
+wp-content/backups/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/cache/
+wp-content/blogs.dir/
+
+# Logs
+*.log
+error_log
+access_log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Node modules (if using build tools)
+node_modules/
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Packages
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# WordPress specific
+wp-content/plugins/hello.php
+wp-content/themes/twenty*/
+
+# Security files
+wp-content/uploads/index.php
+wp-content/plugins/index.php
+wp-content/themes/index.php
+wp-content/upgrade/index.php
+wp-content/cache/index.php
